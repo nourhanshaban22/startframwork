@@ -1,0 +1,82 @@
+ section .contact h1, .contact .star {
+    color: #2C3E50;
+}
+.star{
+    position: relative;
+    display: inline-block;
+  width: 100%;
+}
+.contact .star::before{
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 40%;
+    width: 8%;
+    height: 4px;
+    transform: translateY(-50%);
+    background-color: #2C3E50;
+}
+.contact .star::after{
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 40%;
+    width: 8%;
+    height: 4px;
+    transform: translateY(-50%);
+    background-color:#2C3E50;
+}
+.contact-form {
+  max-width: 800px;
+}
+
+.form-group {
+  position: relative;
+  margin-bottom: 35px;
+}
+
+.form-control {
+    border: none !important;
+  border-bottom: 1px solid #ccc !important;
+  border-radius: 0 !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+  padding: 10px 0;
+
+}
+
+.form-control:focus {
+  border-bottom-color: #1ABC9C;
+  box-shadow: none;
+}
+
+.form-group label {
+  position: absolute;
+  left: 0;
+  top: 10px;
+  color: #777;
+  font-size: 16px;
+  pointer-events: none;
+  transition: 0.3s ease;
+}
+
+.form-control:focus + label,
+.form-control:not(:placeholder-shown) + label {
+  top: -15px;
+  font-size: 13px;
+  color: #1ABC9C;
+}
+
+/* إخفاء placeholder */
+.form-control::placeholder {
+  color: transparent;
+}
+.contact button{
+    background-color: #1ABC9C;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+}
+    
+

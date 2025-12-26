@@ -1,0 +1,56 @@
+section .portfolio h1, .portfolio .star {
+    color: #2C3E50;
+}
+.star{
+    position: relative;
+    display: inline-block;
+  width: 100%;
+}
+.portfolio .star::before{
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 40%;
+    width: 8%;
+    height: 4px;
+    transform: translateY(-50%);
+    background-color: #2C3E50;
+}
+.portfolio .star::after{
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 40%;
+    width: 8%;
+    height: 4px;
+    transform: translateY(-50%);
+    background-color: #2C3E50;
+}
+.portfolio .imge{
+    position: relative;
+    border-radius: 18px;
+}
+.imge img{
+     border-radius: 18px;
+}
+.portfolio .imge .layer{
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    height: 100%;
+    background-color: #1ABA9F;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 18px;
+    opacity: 0;
+    transition: all 0.4s ease-in;
+}
+.portfolio .imge .layer i{
+    font-size: 65px;
+    color: white;
+}
+.imge:hover .layer{
+    opacity: 1;
+}

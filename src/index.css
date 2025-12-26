@@ -1,0 +1,30 @@
+.bg-main-color{
+    background-color: #2C3E50;
+}
+section{
+    background-color: #1ABC9C;
+    height: 100vh;
+}
+.star{
+    position: relative;
+}
+.star::before{
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 40%;
+    width: 8%;
+    height: 4px;
+    transform: translateY(-50%);
+    background-color: white;
+}
+.star::after{
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 40%;
+    width: 8%;
+    height: 4px;
+    transform: translateY(-50%);
+    background-color: white;
+}
